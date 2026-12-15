@@ -42,4 +42,4 @@ This project uses mpv. Third-party components retain their respective licenses.
 ### Third-Party Components
 
 - mpv Windows build: https://github.com/shinchiro/mpv-winbuild-cmake
-- Source code: https://github.com/shinchiro/mpv-winbuild-cmake
+- Source code: https://github.com/shinchiro/mpv-winbuild-cmake/releases
