@@ -1,66 +1,30 @@
 # mpv-GUI
 
-mpvのフロントエンドとして動作するマルチメディアプレイヤーです。
+mpv-GUI is a multimedia player that works as a frontend for mpv.
 
-### メイン画面
-![メイン画面](main.webp)
+Its standout feature is Scene Search, which allows you to browse through a video by extracting and displaying frames at intervals ranging from 15 seconds to 5 minutes.
 
-### シーンサーチ
-![シーンサーチ](scene-search.webp)
+### Main Window
+![Main Window](main.webp)
 
-### 設定画面
-![設定画面](settings.webp)
+### Scene Search
+![Scene Search](scene-search.webp)
 
-## 動作環境
+### Settings
+![Settings](settings.webp)
 
-Windows 11 / 10で動作することを前提に開発しています。
+## System Requirements
 
-ほとんどの環境では別途ランタイムのインストールは不要ですが、環境によってはVisual C++ x64再頒布可能パッケージのインストールが必要です。
+Designed for Windows 10 and Windows 11.
 
-[Visual C++ 再頒布可能パッケージのダウンロード](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist?view=msvc-170)
+In most environments, no additional runtime installation is required. However, depending on your system, you may need to install the Visual C++ Redistributable (x64).
 
-## インストール・アンインストール
+[Download Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
-圧縮ファイルを展開後、任意の場所に配置し、中にある実行ファイル（mpv-GUI.exe）から起動します。
+## Installation and Uninstallation
 
-ファイルの関連付け（既定のアプリ）を行った場合のみレジストリに記録されます。それ以外ではレジストリを使用していないため、アンインストールはフォルダごと削除するだけです。
+Extract the archive to any folder and run `mpv-GUI.exe` to launch the application.
 
-## 更新履歴
+The application only writes to the Windows Registry when configuring file associations (Default Apps). Otherwise, it does not use the Registry.
 
-### 2026/12/15 - Version 2.1
-- GUIのテキストを外部化して多言語対応化。
-
-### 2026/12/02 - Version 2.0
-- 機能設定にシーンプレビュー機能を実装。シークバー上にマウスポインタを当てることで、その位置の映像のサムネイル画面を表示できるように修正。
-
-### 2026/12/01 - Version 1.9
-- 設定画面内の用語を修正。
-- チャプターの区切り線の色をメーター色と背景色に合わせるように変更。
-- 外観設定にテーマ色を追加し、操作バーのボタンの有効時の色を指定できるように修正。
-
-### 2026/11/29 - Version 1.8
-- フルスクリーン時にタスクバーの後ろに隠れてしまうことがある問題を修正。
-- 外観設定のOSD表示時間に常時時間表示 1/2を追加。
-- OSD背景の不透明度を設定できるように修正。
-- キー操作設定にOSDで時間を表示/非表示にするコマンドを追加。
-- 詳細設定にボイス強調機能を実装。
-
-### 2026/11/28 - Version 1.7
-- キー操作設定で「,」や「+」といった記号が正常に登録されなかった問題を修正。
-- DPI環境によっては起動時の表示位置の復元が正しく反映されない問題と、既定の表示位置を選択している場合は画面中央に表示するように修正。
-- マウス操作設定にスキップ 1/2の前と後ろ、コマ送り、コマ戻しを追加。
-- 標準でフルスクリーン状態をEscキーで解除できるように修正。
-
-### 2026/11/20 - Version 1.6
-- 詳細設定を追加。
-- HDR動画に対応。
-- シーク時のOSDバーの表示の有無を追加。
-- 追いかけ再生の安全マージンの時間設定を追加。
-- シーンサーチのサムネイル表示に7分割・9分割を選択できるように実装。
-- シーンサーチに15秒間隔を追加。
-- yt-dlpとの連携機能を追加。
-- その他、安定性やバグの修正。
-
-### 2026/11/17 - Version 1.5
-初版公開。
-- シーンサーチ機能など、マルチメディアプレイヤーの基本機能を実装。
+To uninstall, simply delete the application folder.
