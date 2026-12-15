@@ -32,3 +32,9 @@ To uninstall, simply delete the application folder.
 ## Download
 
 Download the latest version from the [Releases](../../releases/latest) page.
+
+## License
+
+mpv-GUI is licensed under the GNU General Public License v2.0 or later (GPL-2.0-or-later).
+
+This project uses mpv. See the respective licenses of third-party components.
