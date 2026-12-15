@@ -38,3 +38,10 @@ Download the latest version from the [Releases](../../releases/latest) page.
 mpv-GUI is licensed under the GNU General Public License v3.0 (GPL-3.0).
 
 This project uses mpv. Third-party components retain their respective licenses.
+
+### Third-Party Components
+
+- mpv: https://github.com/mpv-player/mpv
+- mpv Windows build: https://github.com/shinchiro/mpv-winbuild-cmake
+
+mpv is licensed under GPL-2.0-or-later.
