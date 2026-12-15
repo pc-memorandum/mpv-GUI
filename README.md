@@ -28,3 +28,7 @@ Extract the archive to any folder and run `mpv-GUI.exe` to launch the applicatio
 The application only writes to the Windows Registry when configuring file associations (Default Apps). Otherwise, it does not use the Registry.
 
 To uninstall, simply delete the application folder.
+
+## Download
+
+Download the latest version from the [Releases](../../releases/latest) page.
